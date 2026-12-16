@@ -96,8 +96,8 @@
       ],
       "disclaimer": "Questo non dimostra alcun illecito. Indica solo una concentrazione di segnali quantitativi che merita verifica umana.\n",
       "data_through": "2026-08-12",
-      "snapshot_created_at": "2026-12-15",
-      "explorer_sha": "779f810c8c7ee8b99f742a469ac1cd14bd321ebb597118bddfb49bed7044b3f4",
+      "snapshot_created_at": "2026-12-16",
+      "explorer_sha": "7454de7d7eb56ffe0c22a9f238cd7aa12c4848229dec95074da08e4c1318e5c5",
       "data_quality": "weak",
       "data_quality_flags": [
         "all_award_dates_identical"
@@ -204,8 +204,8 @@
       ],
       "disclaimer": "Questo non dimostra alcun illecito. Indica solo una concentrazione di segnali quantitativi che merita verifica umana.\n",
       "data_through": "2026-08-12",
-      "snapshot_created_at": "2026-12-15",
-      "explorer_sha": "779f810c8c7ee8b99f742a469ac1cd14bd321ebb597118bddfb49bed7044b3f4",
+      "snapshot_created_at": "2026-12-16",
+      "explorer_sha": "7454de7d7eb56ffe0c22a9f238cd7aa12c4848229dec95074da08e4c1318e5c5",
       "data_quality": "weak",
       "data_quality_flags": [
         "all_award_dates_identical"
@@ -303,8 +303,8 @@
       ],
       "disclaimer": "Questo non dimostra alcun illecito. Indica solo una concentrazione di segnali quantitativi che merita verifica umana.\n",
       "data_through": "2026-08-12",
-      "snapshot_created_at": "2026-12-15",
-      "explorer_sha": "779f810c8c7ee8b99f742a469ac1cd14bd321ebb597118bddfb49bed7044b3f4",
+      "snapshot_created_at": "2026-12-16",
+      "explorer_sha": "7454de7d7eb56ffe0c22a9f238cd7aa12c4848229dec95074da08e4c1318e5c5",
       "data_quality": "weak",
       "data_quality_flags": [
         "single_source_url_repeated"
